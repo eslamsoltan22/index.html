@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e1e1e, #7b777a);
+}
+
+
+.cv {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: white;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgb(0, 0, 0);
+}
+
+
+.left {
+    width: 30%;
+    background-color: #8a8ea1;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.left img {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    margin-bottom: 40px;
+    transition: 0.3s;
+}
+
+
+
+.left img:hover {
+    transform: scale(1.05);
+}
+
+.left h2 {
+    margin-bottom: 10px;
+}
+
+.college {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+
+.right {
+    width: 70%;
+    padding: 35px;
+}
+
+
+.card {
+    background-color: #f4f4f4;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    background-color: #e8e8ff;
+}
+
+.card h3 {
+    color: #183bd9;
+    margin-bottom: 10px;
+}
+
+
+.skills,
+.projects {
+    list-style: none;
+}
+
+.skills li,
+.projects li {
+    display: inline-block;
+    background-color: #a5a6a8;
+    color: white;
+    padding: 8px 18px;
+    margin: 6px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills li:hover,
+.projects li:hover {
+    background-color: #4ba27f;
+    transform: scale(1.1);
+}
+
+.icons {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+.instagram {
+    background-color: #E1306C;
+}
+
+.email {
+    background-color: #667eea;
+}
+
+.phone {
+    background-color: #2ecc71;
+}
+
+.icon:hover {
+    transform: scale(1.2) rotate(5deg);
+    box-shadow: 0 10px 20px rgb(85, 0, 255);
+}
